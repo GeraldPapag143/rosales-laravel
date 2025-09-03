@@ -73,11 +73,15 @@
             </ul>
           </li>
           <li><a href="#contact">Contact</a></li>
-          <li><a href="">Log Out</a></li>
+          <li><a href="#" onclick='event.preventDefault(); document.getElementById("logout-form").submit();'>Logout</a></li>
         </ul>
         <i class="mobile-nav-toggle d-xl-none bi bi-list"></i>
       </nav>
 
+      <form action="{{ route('logout') }}" method='POST' id="logout-form">
+        @csrf
+      </form>
+      
     </div>
   </header>
 
